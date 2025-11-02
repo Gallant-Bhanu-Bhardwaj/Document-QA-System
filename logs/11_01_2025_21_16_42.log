@@ -1,0 +1,4 @@
+[2025-11-01 21:16:55,283] 20 root - INFO - Loading file: Linear Regression.pdf
+[2025-11-01 21:16:55,313] 42 root - INFO - File loaded successfully: Linear Regression.pdf
+[2025-11-01 21:16:55,937] 19 root - INFO - Initializing local HuggingFace embedding model...
+[2025-11-01 21:16:55,975] 227 sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2

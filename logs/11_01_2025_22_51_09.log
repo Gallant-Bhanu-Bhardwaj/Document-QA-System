@@ -1,0 +1,6 @@
+[2025-11-01 22:51:22,644] 20 root - INFO - Loading file: Vector Spaces, subspaces, span, basis vector, rank, echelon.pdf
+[2025-11-01 22:51:22,672] 42 root - INFO - File loaded successfully: Vector Spaces, subspaces, span, basis vector, rank, echelon.pdf
+[2025-11-01 22:51:32,847] 19 root - INFO - Initializing local HuggingFace embedding model...
+[2025-11-01 22:51:32,891] 227 sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+[2025-11-01 22:51:37,282] 28 root - INFO - Creating local vector index...
+[2025-11-01 22:51:37,677] 31 root - INFO - Local embedding index successfully created.
