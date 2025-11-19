@@ -1,0 +1,7 @@
+[2025-11-15 01:39:43,657] 66 root - INFO - Processing: Soft Computing Notes.pdf
+[2025-11-15 01:39:43,661] 82 root - INFO - 'Soft Computing Notes.pdf' has no digital text. Running OCR...
+[2025-11-15 01:39:55,250] 52 root - INFO - OCR Error: tesseract is not installed or it's not in your PATH. See README file for more information.
+[2025-11-15 01:39:55,279] 86 root - WARNING - OCR failed or found no text in 'Soft Computing Notes.pdf'.
+[2025-11-15 01:39:59,488] 219 sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+[2025-11-15 01:39:59,488] 227 sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+[2025-11-15 01:40:03,922] 119 root - WARNING - Skipping 'Soft Computing Notes.pdf' as it is empty.

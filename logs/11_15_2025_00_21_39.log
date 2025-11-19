@@ -1,0 +1,6 @@
+[2025-11-15 00:21:48,673] 402 PyPDF2.generic._base - WARNING - FloatObject (b'0.00-42283293') invalid; use 0.0 instead
+[2025-11-15 00:21:55,885] 219 sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+[2025-11-15 00:21:55,885] 227 sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+[2025-11-15 00:22:01,285] 1729 huggingface_hub.file_download - WARNING - Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+[2025-11-15 00:26:28,607] 131 faiss.loader - INFO - Loading faiss with AVX2 support.
+[2025-11-15 00:26:28,834] 133 faiss.loader - INFO - Successfully loaded faiss with AVX2 support.

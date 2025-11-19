@@ -1,0 +1,13 @@
+[2025-11-02 15:28:09,430] 20 root - INFO - Loading file: OS_Full_Notes.pdf
+[2025-11-02 15:28:09,591] 42 root - INFO - File loaded successfully: OS_Full_Notes.pdf
+[2025-11-02 15:28:11,130] 19 root - INFO - Initializing local HuggingFace embedding model...
+[2025-11-02 15:28:11,133] 227 sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+[2025-11-02 15:28:23,486] 1729 huggingface_hub.file_download - WARNING - Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+[2025-11-02 15:29:08,536] 28 root - INFO - Creating local vector index...
+[2025-11-02 15:29:10,731] 31 root - INFO - Local embedding index successfully created.
+[2025-11-02 15:33:43,467] 20 root - INFO - Loading file: OS_Full_Notes.pdf
+[2025-11-02 15:33:43,603] 42 root - INFO - File loaded successfully: OS_Full_Notes.pdf
+[2025-11-02 15:33:45,528] 19 root - INFO - Initializing local HuggingFace embedding model...
+[2025-11-02 15:33:45,531] 227 sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+[2025-11-02 15:34:23,768] 28 root - INFO - Creating local vector index...
+[2025-11-02 15:34:24,436] 31 root - INFO - Local embedding index successfully created.

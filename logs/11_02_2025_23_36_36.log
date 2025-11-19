@@ -1,0 +1,4 @@
+[2025-11-02 23:36:56,967] 219 sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+[2025-11-02 23:36:56,967] 227 sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+[2025-11-02 23:37:03,938] 131 faiss.loader - INFO - Loading faiss with AVX2 support.
+[2025-11-02 23:37:03,983] 133 faiss.loader - INFO - Successfully loaded faiss with AVX2 support.
