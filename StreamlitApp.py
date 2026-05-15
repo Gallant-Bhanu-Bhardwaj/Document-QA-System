@@ -6,34 +6,31 @@ import os
 import sys
 import logging
 
-# --- Import OCR & Image Cleaning libraries ---
+# Import OCR & Image Cleaning libraries
 from pdf2image import convert_from_bytes
 import pytesseract
 from PIL import Image
 import cv2 
 import numpy as np 
-# ---------------------------------
 
-# --- Import LangChain libraries ---
+
+# Import LangChain libraries 
 from langchain_community.llms import Ollama
 from langchain_huggingface import HuggingFaceEmbeddings
 from langchain_community.vectorstores import FAISS
-# ---------------------------------
-# ---------------------------------
 
-# --- Setup Logging ---
+# Setup Logging
 logging.basicConfig(level=logging.INFO, stream=sys.stdout, format='%(asctime)s - %(levelname)s - %(message)s')
 
 # Load environment variables
 load_dotenv()
 
-# --- CONFIGURATION: Tesseract Path ---
+# CONFIGURATION: Tesseract Path
 try:
     pytesseract.pytesseract.tesseract_cmd = r'C:\Program Files\Tesseract-OCR\tesseract.exe'
 except Exception as e:
     logging.warning(f"Tesseract path error: {e}")
 
-# --------------------------------------------------------------------
 
 def load_model():
     try:
@@ -177,7 +174,7 @@ def main():
     st.title("📄 AI Document Assistant (OCR Enabled)")
     st.markdown("Upload documents (Text or Scans), ask questions, and **edit the answers** if needed.")
 
-    # --- Session State Initialization ---
+    # Session State Initialization 
     if "vector_store" not in st.session_state:
         st.session_state.vector_store = None
     if "last_query" not in st.session_state:
@@ -188,7 +185,7 @@ def main():
     if "edit_mode" not in st.session_state:
         st.session_state.edit_mode = False
 
-    # --- Sidebar: Upload ---
+    # Sidebar: Upload
     with st.sidebar:
         uploaded_files = st.file_uploader("Upload PDFs", type=["pdf"], accept_multiple_files=True)
         if uploaded_files and st.button("Process Documents"):
@@ -198,7 +195,7 @@ def main():
                     st.session_state.vector_store = vs
                     st.success("Index Created Successfully!")
 
-    # --- Main Area: Query & Answer ---
+    # Main Area: Query & Answer
     if st.session_state.vector_store:
         query = st.text_input("Ask a question about your documents:")
 
@@ -214,12 +211,12 @@ def main():
                     st.session_state.last_query = query
                     st.session_state.edit_mode = False # Reset edit mode on new question
             
-            # --- THE NEW TOGGLE UI ---
+            # THE NEW TOGGLE UI
             st.markdown("### Answer")
 
             # LOGIC: If Edit Mode is True -> Show Text Area. Else -> Show Markdown.
             if st.session_state.edit_mode:
-                # --- EDIT MODE ---
+                # EDIT MODE
                 edited_answer = st.text_area(
                     "Edit the answer below:", 
                     value=st.session_state.last_answer, 
@@ -229,16 +226,16 @@ def main():
                 with col1:
                     if st.button("💾 Save Changes"):
                         st.session_state.last_answer = edited_answer
-                        st.session_state.edit_mode = False # Switch back to read-only
-                        st.rerun() # Force reload to show the change
+                        st.session_state.edit_mode = False 
+                        st.rerun() 
             else:
-                # --- READ-ONLY MODE ---
+                # READ ONLY MODE
                 st.write(st.session_state.last_answer)
                 col1, col2 = st.columns([1, 5])
                 with col1:
                     if st.button("✏️ Edit Answer"):
-                        st.session_state.edit_mode = True # Switch to edit mode
-                        st.rerun() # Force reload to show the text area
+                        st.session_state.edit_mode = True 
+                        st.rerun() 
 
 if __name__ == "__main__":
     main()
